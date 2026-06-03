@@ -1,11 +1,6 @@
 # Phishing Website Data Analysis
 
 ## Project Description
-
-I created this project to get a practical understanding of how data analysis is performed on a real dataset. I chose a phishing website dataset because it was simple, structured, and useful for learning the overall analysis process step by step.
-
-The dataset contains different website-related features such as URL structure, redirects, HTTPS usage, and domain information that are commonly associated with phishing websites. Through this project, I explored patterns, relationships, and trends between different website characteristics using data analysis techniques.
-
 This project mainly focuses on four stages:
 
 - Understanding the dataset
